@@ -1920,6 +1920,11 @@ Media Queries
 
 /* mobile */
 @media (max-width: 768px) {
+   /* index/HeroImg */
+  .heroSlideRight img {
+    object-position: 95% center;
+  }
+  
   /* index/serviceTabs */
   .serviceTabs {
     gap: 0;
